@@ -264,11 +264,11 @@ class GtkPreferences
     @offset_button.tooltip_text = _("A website which lists the offset for most drives.\nYour drivename can be found in each logfile.")
 #pack objects
     @padMissingSamples = Gtk::CheckButton.new(_('Pad missing samples with zero\'s'))
-    @padMissingSamples.tooltip_text = _("Libcdio-paranoia (cd-paranoia) can\'t handle offsets \
-larger than 580 for \nfirst (negative offset) and last (positive offset) \
-track.\nThis option fills the rest with empty samples.\n\
-If disabled, the file will not have the correct size.\n\
-It is recommended to enable this option.")
+    @padMissingSamples.tooltip_text = _("Libcdio-paranoia (cd-paranoia) can't handle offsets " +
+      "larger than 580 for \nfirst (negative offset) and last (positive offset) " +
+      "track.\nThis option fills the rest with empty samples.\n" +
+      "If disabled, the file will not have the correct size.\n" +
+      "It is recommended to enable this option.")
     @padMissingSamples.sensitive = false
     @table40.attach(@cdrom_label, 0, 1, 0, 1, Gtk::AttachOptions::FILL, Gtk::AttachOptions::SHRINK, 0, 0)
     @table40.attach(@cdrom_offset_label, 0, 1, 1, 2, Gtk::AttachOptions::FILL, Gtk::AttachOptions::SHRINK, 0, 0)

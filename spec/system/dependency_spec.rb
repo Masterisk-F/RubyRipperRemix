@@ -110,4 +110,15 @@ describe Dependency do
       expect{deps.send(:forceDepsRuntime)}.to raise_error(SystemExit)
     end
   end
+
+  context "When building dependency consequence messages" do
+    let(:deps) {Dependency.new(file, platform='linux')}
+
+    it "should not contain stray backslashes or newlines in discid messages" do
+      deps.send(:setConsequence)
+      consequence = deps.instance_variable_get(:@consequence)
+      expect(consequence['discid']).to eq("You won't have accurate Gnudb string calculation unless Discid is installed.")
+      expect(consequence['cd-discid']).to eq("You won't have accurate Gnudb string calculation unless Cd-discid is installed.")
+    end
+  end
 end

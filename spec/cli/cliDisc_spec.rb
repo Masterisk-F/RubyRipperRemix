@@ -43,4 +43,44 @@ describe CliDisc do
       expect(cli_disc.cd).to eq(second_disc)
     end
   end
+
+  context "When displaying localized headings and prompts" do
+    let(:cli_disc) { setup_cli_disc }
+
+    before do
+      allow(Disc).to receive(:new).and_return(double('Disc').as_null_object)
+      allow(cli_disc).to receive(:discInfo).and_return({})
+      allow(cli_disc).to receive(:trackInfo).and_return({})
+    end
+
+    it "should pass DISC INFO through gettext in showDiscInfo" do
+      allow(cli_disc).to receive(:_).with("DISC INFO").and_return("INFO DISCO")
+      cli_disc.send(:showDiscInfo)
+      expect(out.string).to include("INFO DISCO")
+    end
+
+    it "should pass TRACK INFO through gettext in showTrackInfo" do
+      allow(cli_disc).to receive(:_).with("TRACK INFO").and_return("INFO TRACCE")
+      cli_disc.send(:showTrackInfo)
+      expect(out.string).to include("INFO TRACCE")
+    end
+
+    it "should pass the main menu prompt through gettext" do
+      allow(cli_disc).to receive(:_) {|text| "TR: #{text}"}
+      expect(int).to receive(:get).with("TR: Please type the number of your choice", 99)
+      cli_disc.send(:showMainMenu)
+    end
+
+    it "should pass the disc submenu prompt through gettext" do
+      allow(cli_disc).to receive(:_) {|text| "TR: #{text}"}
+      expect(int).to receive(:get).with("TR: Please type the number of the data you wish to change", 99)
+      cli_disc.send(:showSubMenuDisc)
+    end
+
+    it "should pass the track submenu prompt through gettext" do
+      allow(cli_disc).to receive(:_) {|text| "TR: #{text}"}
+      expect(int).to receive(:get).with("TR: Please type the number of the data you wish to change", 99)
+      cli_disc.send(:showSubMenuTracks)
+    end
+  end
 end

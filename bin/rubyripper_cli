@@ -75,10 +75,10 @@ class CommandLineInterface
   def update(modus, value=false)
     if modus == "ripping_progress"
       progress = "%.3g" % (value * 100)
-      @out.puts "Ripping progress (#{progress} %)"
+      @out.puts _("Ripping progress (%s %%)") % [progress]
     elsif modus == "encoding_progress"
       progress = "%.3g" % (value * 100)
-      @out.puts "Encoding progress (#{progress} %)"
+      @out.puts _("Encoding progress (%s %%)") % [progress]
     elsif modus == "log_change"
       @out.print value
     elsif modus == "error"
@@ -120,7 +120,7 @@ private
     @out.puts ' 5) ' + _('Rip the disc!')
     @out.puts '99) ' + _("Exit RubyRipperRemix...")
     @out.puts ""
-    @int.get("Please type the number of your choice", 99)
+    @int.get(_("Please type the number of your choice"), 99)
   end
 
   #  Loop through the main menu
