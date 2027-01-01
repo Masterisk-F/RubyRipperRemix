@@ -57,4 +57,16 @@ describe CliTracklist do
       expect(second_tracklist.selection).to eq([1, 2, 3])
     end
   end
+
+  context "When displaying the track menu prompt" do
+    it "should pass the prompt string through gettext" do
+      cli_disc = double('CliDisc').as_null_object
+      allow(cli_disc).to receive(:tracks).and_return({})
+      tracklist = CliTracklist.new(cli_disc, out, int, prefs)
+      allow(tracklist).to receive(:_) {|text| "TR: #{text}"}
+
+      expect(int).to receive(:get).with("TR: Please type the number you wish to change", 99)
+      tracklist.send(:showTrackMenu)
+    end
+  end
 end

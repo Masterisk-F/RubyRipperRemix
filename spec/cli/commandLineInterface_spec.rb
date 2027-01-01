@@ -61,4 +61,39 @@ describe CommandLineInterface do
       expect { cli.send(:loopMainMenu) }.to output(/Error/).to_stdout
     end
   end
+
+  context "When displaying localized progress messages and prompts" do
+    it "should format ripping progress output across boundary values" do
+      cli = setup_cli
+      cli.update("ripping_progress", 0.0)
+      cli.update("ripping_progress", 0.1234)
+      cli.update("ripping_progress", 1.0)
+      expect(out.string).to eq(
+        "Ripping progress (0 %)\n" \
+        "Ripping progress (12.3 %)\n" \
+        "Ripping progress (100 %)\n"
+      )
+    end
+
+    it "should pass ripping progress format string through gettext" do
+      cli = setup_cli
+      allow(cli).to receive(:_).with("Ripping progress (%s %%)").and_return("Avanzamento ripping (%s %%)")
+      cli.update("ripping_progress", 0.5)
+      expect(out.string).to eq("Avanzamento ripping (50 %)\n")
+    end
+
+    it "should pass encoding progress format string through gettext" do
+      cli = setup_cli
+      allow(cli).to receive(:_).with("Encoding progress (%s %%)").and_return("Avanzamento codifica (%s %%)")
+      cli.update("encoding_progress", 0.1234)
+      expect(out.string).to eq("Avanzamento codifica (12.3 %)\n")
+    end
+
+    it "should pass the main menu prompt through gettext" do
+      cli = setup_cli
+      allow(cli).to receive(:_) {|text| "TR: #{text}"}
+      expect(int).to receive(:get).with("TR: Please type the number of your choice", 99)
+      cli.send(:showMainMenu)
+    end
+  end
 end
