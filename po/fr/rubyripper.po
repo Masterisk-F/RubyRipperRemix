@@ -19,6 +19,14 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1)\n"
 "X-Generator: Gtranslator 3.38.0\n"
 
+#, fuzzy
+msgid "Ripping progress (%s %%)"
+msgstr "Progression de l'extraction %s %%"
+
+#, fuzzy
+msgid "Encoding progress (%s %%)"
+msgstr "Progression de l'encodage %s %%"
+
 msgid "y"
 msgstr "o"
 
@@ -49,6 +57,10 @@ msgstr "Extraire le disque !"
 
 msgid "Exit RubyRipperRemix..."
 msgstr "Quitter RubyRipperRemix..."
+
+#, fuzzy
+msgid "Please type the number of your choice"
+msgstr "Saisissez votre choix de numéro SVP :"
 
 msgid "Thanks for using RubyRipperRemix."
 msgstr "Merci d'avoir utilisé RubyRipperRemix."
@@ -98,14 +110,14 @@ msgstr "Annuler"
 msgid "Preferences"
 msgstr "Préférences"
 
+msgid "Disc info"
+msgstr "Infos sur le disque"
+
 msgid "Scan drive"
 msgstr "Analyse du lecteur"
 
 msgid "Rip cd now!"
 msgstr "Extraire le CD !"
-
-msgid "Disc info"
-msgstr "Infos sur le disque"
 
 msgid "Close tray"
 msgstr "Fermer le lecteur"
@@ -155,6 +167,10 @@ msgstr "Nombre de  pistes : %s"
 msgid "Total playtime: %s"
 msgstr "Durée totale : %s"
 
+#, fuzzy
+msgid "DISC INFO"
+msgstr "ÉDITER LES INFOS SUR LE DISQUE"
+
 msgid "Artist:"
 msgstr "Artiste :"
 
@@ -172,6 +188,10 @@ msgstr "Infos supplémentaires sur le disque :"
 
 msgid "Marked as various disc? [%s]"
 msgstr "Marqué comme disque divers ? [%s]"
+
+#, fuzzy
+msgid "TRACK INFO"
+msgstr "ÉDITER LES INFOS SUR LES PISTES"
 
 msgid "Submit DiscID to MusicBrainz via : %s"
 msgstr ""
@@ -193,6 +213,10 @@ msgstr "ÉDITER LES INFOS SUR LE DISQUE"
 
 msgid "Back to metadata menu"
 msgstr "Retour vers le menu des métadonnées"
+
+#, fuzzy
+msgid "Please type the number of the data you wish to change"
+msgstr "o"
 
 msgid "Number %s is not a valid choice, try again."
 msgstr "Le numéro %s n'est pas un choix valide, essayez de nouveau."
@@ -221,6 +245,14 @@ msgid ""
 "Please enter an integer value. Try again.\n"
 msgstr ""
 "Veuillez entrer un nombre entier. Réessayez.\n"
+
+#, fuzzy
+msgid "WARNING: the provided configfile is not found."
+msgstr "non"
+
+#, fuzzy
+msgid "The default preferences are used instead."
+msgstr "n"
 
 msgid ""
 "\n"
@@ -256,6 +288,10 @@ msgstr "Autres"
 
 msgid "Don't change any setting"
 msgstr "Ne changer aucun paramètre"
+
+#, fuzzy
+msgid "Please type the number of the setting you wish to change"
+msgstr "o"
 
 msgid "SECURE RIPPING PREFERENCES"
 msgstr "PRÉFÉRENCES DE L'EXTRACTION SÛRE"
@@ -573,6 +609,10 @@ msgstr "Sélectionner/désélectionner toutes les pistes"
 msgid "Back to main menu"
 msgstr "Retour vers l'écran principal"
 
+#, fuzzy
+msgid "Please type the number you wish to change"
+msgstr "o"
+
 msgid "ERROR: No audio tracks found!"
 msgstr "ERREUR : Aucune piste audio de trouvée !"
 
@@ -733,10 +773,12 @@ msgstr ""
 msgid "All"
 msgstr "Toutes"
 
-msgid "Track names \\(%s track(s)\\)"
+#, fuzzy
+msgid "Track names (%s track(s))"
 msgstr "Noms de piste \\(%s piste(s)\\)"
 
-msgid "Length \\(%s\\)"
+#, fuzzy
+msgid "Length (%s)"
 msgstr "Durée \\(%s\\)"
 
 msgid "<b>Disc info</b>"
@@ -831,14 +873,10 @@ msgstr "Remplir les échantillons manquants avec des zéros."
 
 #, fuzzy
 msgid ""
-"Libcdio-paranoia (cd-paranoia) can\\'t handle offsets \\\n"
-"larger than 580 for \n"
-"first (negative offset) and last (positive offset) \\\n"
-"track.\n"
+"Libcdio-paranoia (cd-paranoia) can't handle offsets larger than 580 for \n"
+"first (negative offset) and last (positive offset) track.\n"
 "This option fills the rest with empty samples.\n"
-"\\\n"
 "If disabled, the file will not have the correct size.\n"
-"\\\n"
 "It is recommended to enable this option."
 msgstr ""
 "Cdparanoia ne peut pas gérer les décalages de plus de\n"
@@ -1433,9 +1471,8 @@ msgstr "Vous ne pourrez pas utiliser l'interface gtk3"
 msgid "You won't be able to use translations."
 msgstr "Vous ne pourrez pas utiliser les traductions"
 
-msgid ""
-"You won't have accurate Gnudb string \\\n"
-"calculation unless %s is installed."
+#, fuzzy
+msgid "You won't have accurate Gnudb string calculation unless %s is installed."
 msgstr "Sans l'installation de %s, vous n'aurez pas de calcul de chaînes Gnudb précis."
 
 msgid "Your disc tray can not be opened after ripping"
@@ -1495,356 +1532,3 @@ msgstr ""
 "\n"
 "VÉRIFICATION DES DÉPENDANCES OPTIONNELLES\n"
 "\n"
-
-#, fuzzy
-msgid "Disc Info"
-msgstr "Infos sur le disque"
-
-msgid "Rip"
-msgstr ""
-
-#, fuzzy
-msgid "Title"
-msgstr "Titre:"
-
-#, fuzzy
-msgid "Edit Metadata"
-msgstr "Métadonnées"
-
-#, fuzzy
-msgid "Select Tracks"
-msgstr "Piste"
-
-#, fuzzy
-msgid "Edit Disc Info"
-msgstr "Éditer les infos sur le disque"
-
-msgid "Select field to edit:"
-msgstr ""
-
-#, fuzzy
-msgid "Edit Track Info"
-msgstr "Éditer les infos sur les pistes"
-
-msgid "Select track to edit:"
-msgstr ""
-
-#, fuzzy
-msgid "Select Tracks to Rip"
-msgstr "Piste"
-
-msgid "Use Space to toggle, Enter to confirm:"
-msgstr ""
-
-#, fuzzy
-msgid "Goodbye!"
-msgstr "o"
-
-#, fuzzy
-msgid "Scanning drive %s for an audio disc..."
-msgstr "...À la recherche d'un disque audio dans %s."
-
-msgid "Press [F2] to start scanning the drive."
-msgstr ""
-
-msgid "No disc found in %s!"
-msgstr ""
-
-msgid ""
-"Please insert a disc and push 'Scan drive'.\n"
-"\n"
-"The cdrom drive can be set in 'Preferences'."
-msgstr ""
-
-#, fuzzy
-msgid "An unknown error occurred."
-msgstr "non"
-
-#, fuzzy
-msgid "Open/Close Tray"
-msgstr "o"
-
-#, fuzzy
-msgid "Multiple MusicBrainz releases found. Which one would you prefer?"
-msgstr "o"
-
-#, fuzzy
-msgid "Date"
-msgstr "Date:"
-
-#, fuzzy
-msgid "Country"
-msgstr "Région:"
-
-#, fuzzy
-msgid "Barcode"
-msgstr "Code-barres:"
-
-#, fuzzy
-msgid "Unknown country"
-msgstr "Région inconnu"
-
-#, fuzzy
-msgid "Multiple Gnudb hits found. Which one would you prefer?"
-msgstr "Gnudb"
-
-msgid "Select release:"
-msgstr ""
-
-#, fuzzy
-msgid "CD-ROM Device"
-msgstr "Périphérique"
-
-msgid "CD-ROM Offset"
-msgstr ""
-
-#, fuzzy
-msgid "Pad missing samples with zeroes"
-msgstr "Remplir les échantillons manquants avec des zéros."
-
-#, fuzzy
-msgid "Match all chunks count"
-msgstr "Concordance de tous les échantillons"
-
-#, fuzzy
-msgid "Match erroneous chunks count"
-msgstr "Concordance des échantillons erronés"
-
-#, fuzzy
-msgid "Max trials (0=unlimited)"
-msgstr "Essais maximum (0 = illimité) :"
-
-msgid "AccurateRip validation"
-msgstr ""
-
-#, fuzzy
-msgid "CTDB verification (image only)"
-msgstr "o"
-
-#, fuzzy
-msgid "Verify every trial"
-msgstr "o"
-
-msgid "Extra cd-paranoia parameters"
-msgstr "Paramètres supplémentaires pour cd-paranoia"
-
-msgid "Eject on completion"
-msgstr ""
-
-msgid "Only keep log when errors"
-msgstr ""
-
-#, fuzzy
-msgid "Create a cuesheet"
-msgstr "Créer un fichier .cue"
-
-msgid "Rip to single file (Image)"
-msgstr ""
-
-msgid "Min seconds to be hidden track"
-msgstr ""
-
-msgid "Pre-emphasis handling"
-msgstr ""
-
-msgid "FLAC"
-msgstr ""
-
-#, fuzzy
-msgid "FLAC options"
-msgstr "n"
-
-msgid "Vorbis"
-msgstr ""
-
-#, fuzzy
-msgid "Oggenc options"
-msgstr "Options pour Oggenc"
-
-msgid "LAME MP3"
-msgstr ""
-
-#, fuzzy
-msgid "LAME options"
-msgstr "n"
-
-msgid "Nero AAC"
-msgstr ""
-
-#, fuzzy
-msgid "Nero options"
-msgstr "Préférences de déboguage"
-
-msgid "Fraunhofer AAC"
-msgstr ""
-
-#, fuzzy
-msgid "Fraunhofer options"
-msgstr "Options pour Fraunhofer"
-
-msgid "WavPack"
-msgstr ""
-
-#, fuzzy
-msgid "WavPack options"
-msgstr "Options pour WavPack"
-
-msgid "Opus"
-msgstr ""
-
-#, fuzzy
-msgid "Opus options"
-msgstr "Préférences Gnudb"
-
-msgid "WAVE"
-msgstr ""
-
-msgid "Other codec"
-msgstr ""
-
-msgid "Playlist support"
-msgstr ""
-
-#, fuzzy
-msgid "Max extra encoding threads"
-msgstr "Fils d'exécution supplémentaires maximum pour l'encodage"
-
-msgid "Gnudb use first hit"
-msgstr ""
-
-#, fuzzy
-msgid "MusicBrainz preferred countries"
-msgstr "Date Musicbrainz préférée"
-
-#, fuzzy
-msgid "MusicBrainz preferred date"
-msgstr "Date Musicbrainz préférée"
-
-#, fuzzy
-msgid "MusicBrainz use earliest date"
-msgstr "Date Musicbrainz préférée"
-
-#, fuzzy
-msgid "Normal files scheme"
-msgstr "Non"
-
-#, fuzzy
-msgid "Various files scheme"
-msgstr "Modèle de nommage pour artistes divers"
-
-msgid "Image files scheme"
-msgstr ""
-
-#, fuzzy
-msgid "Replace spaces with underscores"
-msgstr "Remplacer les espaces par des traits de soulignement"
-
-msgid "Downsize all capital letters"
-msgstr ""
-
-#, fuzzy
-msgid "User Interface Type"
-msgstr "o"
-
-#, fuzzy
-msgid " Preferences "
-msgstr "Préférences"
-
-#, fuzzy
-msgid "Change Tab"
-msgstr "n"
-
-msgid "Select Item"
-msgstr ""
-
-msgid "Edit/Toggle"
-msgstr ""
-
-#, fuzzy
-msgid "Save Settings"
-msgstr "n"
-
-msgid "Back to Disc Info"
-msgstr ""
-
-#, fuzzy
-msgid ""
-"Validation Error: 'Match all chunks' count must be less than or equal to 'Matc"
-"h erroneous chunks' count!"
-msgstr "Concordance des échantillons erronés"
-
-#, fuzzy
-msgid "Preferences saved successfully."
-msgstr "Préférences"
-
-#, fuzzy
-msgid "Ripping Status"
-msgstr "Préférences pour l'extraction"
-
-msgid "Ripping progress"
-msgstr ""
-
-msgid "Encoding progress"
-msgstr ""
-
-msgid "Log Output"
-msgstr ""
-
-#, fuzzy
-msgid "Ripping cancelled by user."
-msgstr "o"
-
-msgid "The directory %s already exists."
-msgstr ""
-
-#, fuzzy
-msgid "Delete existing directory (Overwrite)"
-msgstr "o"
-
-#, fuzzy
-msgid "Auto rename directory (Rename)"
-msgstr "o"
-
-#, fuzzy
-msgid "What do you want RubyRipperRemix to do?"
-msgstr "o"
-
-#, fuzzy
-msgid "Open Log File"
-msgstr "Ouvrir le journal"
-
-#, fuzzy
-msgid "Open Destination Directory"
-msgstr "o"
-
-#, fuzzy
-msgid "Return to Main Menu"
-msgstr "Retour vers l'écran principal"
-
-msgid "Choose an action:"
-msgstr ""
-
-#, fuzzy
-msgid "Log file not found!"
-msgstr "non"
-
-#, fuzzy
-msgid "Directory not found!"
-msgstr "non"
-
-#, fuzzy
-msgid "The rip has successfully finished."
-msgstr "o"
-
-#, fuzzy
-msgid "The rip had some problems. Please check the summary/log."
-msgstr "o"
-
-#, fuzzy
-msgid "Short Summary"
-msgstr "o"
-
-#, fuzzy
-msgid "Select Action"
-msgstr "Les options séléctionées"
-

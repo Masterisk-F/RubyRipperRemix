@@ -6,10 +6,10 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: RubyRipperRemix 0.8.0rc4_0.2.0\n"
+"Project-Id-Version: RubyRipperRemix 0.8.0rc4_0.6.0\n"
 "Report-Msgid-Bugs-To: bleskodev@ennumia.eu\n"
-"POT-Creation-Date: 2026-06-16 00:22+0900\n"
-"PO-Revision-Date: 2026-06-16 00:22+0900\n"
+"POT-Creation-Date: 2027-01-01 18:00+0900\n"
+"PO-Revision-Date: 2027-01-01 18:00+0900\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
@@ -18,12 +18,25 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
+#: ../bin/rubyripper_cli:78
+msgid "Ripping progress (%s %%)"
+msgstr ""
+
+#: ../bin/rubyripper_cli:81
+msgid "Encoding progress (%s %%)"
+msgstr ""
+
 #: ../bin/rubyripper_cli:87 ../lib/rubyripper/cli/cliGetAnswer.rb:47
 msgid "y"
 msgstr ""
 
 #: ../bin/rubyripper_cli:87
 msgid "Do you want to change your settings? (y/n) : "
+msgstr ""
+
+#: ../bin/rubyripper_cli:99 ../lib/rubyripper/cli/cliArguments.rb:47
+#: ../lib/rubyripper/rippingInfoAtStart.rb:49
+msgid "RubyRipperRemix version %s"
 msgstr ""
 
 #: ../bin/rubyripper_cli:114
@@ -54,6 +67,10 @@ msgstr ""
 msgid "Exit RubyRipperRemix..."
 msgstr ""
 
+#: ../bin/rubyripper_cli:123 ../lib/rubyripper/cli/cliDisc.rb:139
+msgid "Please type the number of your choice"
+msgstr ""
+
 #: ../bin/rubyripper_cli:130
 msgid "Thanks for using RubyRipperRemix."
 msgstr ""
@@ -67,7 +84,6 @@ msgid "Number %s is not a valid choice, try again"
 msgstr ""
 
 #: ../bin/rubyripper_cli:156 ../bin/rubyripper_gtk3:435
-#: ../lib/rubyripper/tui/tuiApp.rb:162
 msgid "Please solve the following configuration errors first:"
 msgstr ""
 
@@ -95,7 +111,7 @@ msgstr ""
 msgid "Please enter the number of your choice: "
 msgstr ""
 
-#: ../bin/rubyripper_gtk3:151 ../bin/rubyripper_gtk3:254
+#: ../bin/rubyripper_gtk3:151 ../bin/rubyripper_gtk3:255
 #: ../bin/rubyripper_gtk3:362 ../bin/rubyripper_gtk3:386
 msgid "Open tray"
 msgstr ""
@@ -108,10 +124,8 @@ msgstr ""
 msgid "Secret modus = %s"
 msgstr ""
 
-#: ../bin/rubyripper_gtk3:222 ../bin/rubyripper_gtk3:256
-#: ../bin/rubyripper_gtk3:292 ../lib/rubyripper/tui/tUIDisc.rb:122
-#: ../lib/rubyripper/tui/tuiDisc.rb:122
-#: ../lib/rubyripper/tui/tuiMessages.rb:115
+#: ../bin/rubyripper_gtk3:222 ../bin/rubyripper_gtk3:257
+#: ../bin/rubyripper_gtk3:295
 msgid "Exit"
 msgstr ""
 
@@ -119,23 +133,20 @@ msgstr ""
 msgid "Abort"
 msgstr ""
 
-#: ../bin/rubyripper_gtk3:252 ../bin/rubyripper_gtk3:311
-#: ../lib/rubyripper/tui/tUIDisc.rb:120 ../lib/rubyripper/tui/tuiDisc.rb:120
-#: ../lib/rubyripper/tui/tuiMessages.rb:114
+#: ../bin/rubyripper_gtk3:252
 msgid "Preferences"
 msgstr ""
 
-#: ../bin/rubyripper_gtk3:253 ../lib/rubyripper/tui/tuiMessages.rb:112
+#: ../bin/rubyripper_gtk3:253
+msgid "Disc info"
+msgstr ""
+
+#: ../bin/rubyripper_gtk3:254
 msgid "Scan drive"
 msgstr ""
 
-#: ../bin/rubyripper_gtk3:255 ../lib/rubyripper/tui/tUIDisc.rb:121
-#: ../lib/rubyripper/tui/tuiDisc.rb:121
+#: ../bin/rubyripper_gtk3:256
 msgid "Rip cd now!"
-msgstr ""
-
-#: ../bin/rubyripper_gtk3:346
-msgid "Disc info"
 msgstr ""
 
 #: ../bin/rubyripper_gtk3:381
@@ -148,12 +159,6 @@ msgstr ""
 
 #: ../lib/rubyripper/cli/cliArguments.rb:45
 msgid "Show current version of RubyRipperRemix."
-msgstr ""
-
-#: ../bin/rubyripper_cli:99
-#: ../lib/rubyripper/cli/cliArguments.rb:47
-#: ../lib/rubyripper/rippingInfoAtStart.rb:49
-msgid "RubyRipperRemix version %s"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliArguments.rb:50
@@ -197,95 +202,96 @@ msgstr ""
 msgid "Use config file "
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:68
+#: ../lib/rubyripper/cli/cliDisc.rb:71
 msgid "AUDIO DISC FOUND"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:69
+#: ../lib/rubyripper/cli/cliDisc.rb:72
 msgid "Number of tracks: %s"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:70
+#: ../lib/rubyripper/cli/cliDisc.rb:73
 msgid "Total playtime: %s"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:94 ../lib/rubyripper/cli/cliDisc.rb:162
-#: ../lib/rubyripper/cli/cliDisc.rb:194 ../lib/rubyripper/gtk3/gtkDisc.rb:119
-#: ../lib/rubyripper/tui/tUIDisc.rb:67 ../lib/rubyripper/tui/tUIDisc.rb:148
-#: ../lib/rubyripper/tui/tUIDisc.rb:195 ../lib/rubyripper/tui/tuiDisc.rb:67
-#: ../lib/rubyripper/tui/tuiDisc.rb:148 ../lib/rubyripper/tui/tuiDisc.rb:195
-msgid "Artist:"
-msgstr ""
-
-#: ../lib/rubyripper/cli/cliDisc.rb:95 ../lib/rubyripper/cli/cliDisc.rb:163
-#: ../lib/rubyripper/gtk3/gtkDisc.rb:120 ../lib/rubyripper/tui/tUIDisc.rb:68
-#: ../lib/rubyripper/tui/tUIDisc.rb:150 ../lib/rubyripper/tui/tuiDisc.rb:68
-#: ../lib/rubyripper/tui/tuiDisc.rb:150
-msgid "Album:"
-msgstr ""
-
-#: ../lib/rubyripper/cli/cliDisc.rb:96 ../lib/rubyripper/cli/cliDisc.rb:164
-#: ../lib/rubyripper/gtk3/gtkDisc.rb:121 ../lib/rubyripper/tui/tUIDisc.rb:69
-#: ../lib/rubyripper/tui/tUIDisc.rb:152 ../lib/rubyripper/tui/tuiDisc.rb:69
-#: ../lib/rubyripper/tui/tuiDisc.rb:152
-msgid "Genre:"
+#: ../lib/rubyripper/cli/cliDisc.rb:89
+msgid "DISC INFO"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliDisc.rb:97 ../lib/rubyripper/cli/cliDisc.rb:165
-#: ../lib/rubyripper/gtk3/gtkDisc.rb:122 ../lib/rubyripper/tui/tUIDisc.rb:69
-#: ../lib/rubyripper/tui/tUIDisc.rb:154 ../lib/rubyripper/tui/tuiDisc.rb:69
-#: ../lib/rubyripper/tui/tuiDisc.rb:154
-msgid "Year:"
+#: ../lib/rubyripper/cli/cliDisc.rb:197 ../lib/rubyripper/gtk3/gtkDisc.rb:119
+msgid "Artist:"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliDisc.rb:98 ../lib/rubyripper/cli/cliDisc.rb:166
+#: ../lib/rubyripper/gtk3/gtkDisc.rb:120
+msgid "Album:"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliDisc.rb:99 ../lib/rubyripper/cli/cliDisc.rb:167
+#: ../lib/rubyripper/gtk3/gtkDisc.rb:121
+msgid "Genre:"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliDisc.rb:100 ../lib/rubyripper/cli/cliDisc.rb:168
+#: ../lib/rubyripper/gtk3/gtkDisc.rb:122
+msgid "Year:"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliDisc.rb:101 ../lib/rubyripper/cli/cliDisc.rb:169
 msgid "Extra disc info:"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:99
+#: ../lib/rubyripper/cli/cliDisc.rb:102
 msgid "Marked as various disc? [%s]"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:111 ../lib/rubyripper/tui/tUIDisc.rb:98
-#: ../lib/rubyripper/tui/tuiDisc.rb:98
+#: ../lib/rubyripper/cli/cliDisc.rb:107
+msgid "TRACK INFO"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliDisc.rb:114
 msgid "Submit DiscID to MusicBrainz via : %s"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:130
+#: ../lib/rubyripper/cli/cliDisc.rb:133
 msgid "EDIT METADATA"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:132
+#: ../lib/rubyripper/cli/cliDisc.rb:135
 msgid "Edit the disc info"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:133
+#: ../lib/rubyripper/cli/cliDisc.rb:136
 msgid "Edit the track info"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:134
+#: ../lib/rubyripper/cli/cliDisc.rb:137
 msgid "Return to main menu"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:152
+#: ../lib/rubyripper/cli/cliDisc.rb:155
 msgid "EDIT DISC INFO"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:155 ../lib/rubyripper/cli/cliDisc.rb:184
+#: ../lib/rubyripper/cli/cliDisc.rb:158 ../lib/rubyripper/cli/cliDisc.rb:187
 msgid "Back to metadata menu"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:176
+#: ../lib/rubyripper/cli/cliDisc.rb:160 ../lib/rubyripper/cli/cliDisc.rb:189
+msgid "Please type the number of the data you wish to change"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliDisc.rb:179
 #: ../lib/rubyripper/cli/cliTracklist.rb:81
 msgid "Number %s is not a valid choice, try again."
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:181
+#: ../lib/rubyripper/cli/cliDisc.rb:184
 msgid "EDIT TRACK INFO"
 msgstr ""
 
-#: ../lib/rubyripper/cli/cliDisc.rb:196 ../lib/rubyripper/tui/tUIDisc.rb:190
-#: ../lib/rubyripper/tui/tuiDisc.rb:190
+#: ../lib/rubyripper/cli/cliDisc.rb:199
 msgid "Track name:"
 msgstr ""
 
@@ -311,6 +317,14 @@ msgstr ""
 #: ../lib/rubyripper/cli/cliGetAnswer.rb:79
 msgid ""
 "Please enter an integer value. Try again.\n"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliPreferences.rb:57
+msgid "WARNING: the provided configfile is not found."
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliPreferences.rb:58
+msgid "The default preferences are used instead."
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:84
@@ -355,6 +369,15 @@ msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:109
 msgid "Don't change any setting"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliPreferences.rb:111
+#: ../lib/rubyripper/cli/cliPreferences.rb:155
+#: ../lib/rubyripper/cli/cliPreferences.rb:194
+#: ../lib/rubyripper/cli/cliPreferences.rb:253
+#: ../lib/rubyripper/cli/cliPreferences.rb:329
+#: ../lib/rubyripper/cli/cliPreferences.rb:384
+msgid "Please type the number of the setting you wish to change"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:136
@@ -461,7 +484,6 @@ msgid "second(s)"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:190
-#: ../lib/rubyripper/tui/tuiPreferences.rb:62
 msgid "Append or prepend audio"
 msgstr ""
 
@@ -561,7 +583,6 @@ msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:246
 #: ../lib/rubyripper/cli/cliPreferences.rb:298
-#: ../lib/rubyripper/tui/tuiPreferences.rb:83
 msgid "Commandline passed"
 msgstr ""
 
@@ -575,12 +596,10 @@ msgid "Maximum extra encoding threads"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:249
-#: ../lib/rubyripper/tui/tuiPreferences.rb:86
 msgid "Normalize program"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:250
-#: ../lib/rubyripper/tui/tuiPreferences.rb:87
 msgid "Normalize modus"
 msgstr ""
 
@@ -592,7 +611,6 @@ msgstr ""
 #: ../lib/rubyripper/cli/cliPreferences.rb:414
 #: ../lib/rubyripper/gtk3/gtkDisc.rb:194
 #: ../lib/rubyripper/gtk3/gtkPreferences.rb:688
-#: ../lib/rubyripper/tui/tUIDisc.rb:75 ../lib/rubyripper/tui/tuiDisc.rb:75
 msgid "Artist"
 msgstr ""
 
@@ -662,7 +680,6 @@ msgid "METADATA PREFERENCES"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:319
-#: ../lib/rubyripper/tui/tuiPreferences.rb:91
 msgid "Metadata provider"
 msgstr ""
 
@@ -672,19 +689,16 @@ msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:321
 #: ../lib/rubyripper/cli/cliPreferences.rb:338
-#: ../lib/rubyripper/tui/tuiPreferences.rb:93
 msgid "Gnudb server"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:322
 #: ../lib/rubyripper/cli/cliPreferences.rb:340
-#: ../lib/rubyripper/tui/tuiPreferences.rb:94
 msgid "Gnudb username"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:323
 #: ../lib/rubyripper/cli/cliPreferences.rb:342
-#: ../lib/rubyripper/tui/tuiPreferences.rb:95
 msgid "Gnudb hostname"
 msgstr ""
 
@@ -734,7 +748,6 @@ msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:372
 #: ../lib/rubyripper/cli/cliPreferences.rb:391
-#: ../lib/rubyripper/tui/tuiPreferences.rb:102
 msgid "Base directory"
 msgstr ""
 
@@ -760,13 +773,11 @@ msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:378
 #: ../lib/rubyripper/cli/cliPreferences.rb:398
-#: ../lib/rubyripper/tui/tuiPreferences.rb:108
 msgid "Log file viewer"
 msgstr ""
 
 #: ../lib/rubyripper/cli/cliPreferences.rb:379
 #: ../lib/rubyripper/cli/cliPreferences.rb:400
-#: ../lib/rubyripper/tui/tuiPreferences.rb:109
 msgid "File manager"
 msgstr ""
 
@@ -823,6 +834,10 @@ msgstr ""
 
 #: ../lib/rubyripper/cli/cliTracklist.rb:61
 msgid "Back to main menu"
+msgstr ""
+
+#: ../lib/rubyripper/cli/cliTracklist.rb:63
+msgid "Please type the number you wish to change"
 msgstr ""
 
 #: ../lib/rubyripper/disc/scanDiscCdparanoia.rb:228
@@ -948,8 +963,6 @@ msgid ""
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkDirExists.rb:38
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:94
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:157
 msgid "Cancel rip"
 msgstr ""
 
@@ -992,11 +1005,11 @@ msgid "All"
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkDisc.rb:195
-msgid "Track names \\(%s track(s)\\)"
+msgid "Track names (%s track(s))"
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkDisc.rb:196
-msgid "Length \\(%s\\)"
+msgid "Length (%s)"
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkDisc.rb:271
@@ -1062,15 +1075,11 @@ msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkMultipleMusicBrainzHits.rb:84
 #: ../lib/rubyripper/gtk3/gtkMultipleMusicBrainzHits.rb:115
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:32
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:46
 msgid "Unknown title"
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkMultipleMusicBrainzHits.rb:85
 #: ../lib/rubyripper/gtk3/gtkMultipleMusicBrainzHits.rb:121
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:33
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:47
 msgid "Unknown date"
 msgstr ""
 
@@ -1096,7 +1105,6 @@ msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkMultipleMusicBrainzHits.rb:90
 #: ../lib/rubyripper/gtk3/gtkMultipleMusicBrainzHits.rb:151
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:35
 msgid "Unknown barcode"
 msgstr ""
 
@@ -1124,14 +1132,10 @@ msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkPreferences.rb:267
 msgid ""
-"Libcdio-paranoia (cd-paranoia) can\\'t handle offsets \\\n"
-"larger than 580 for \n"
-"first (negative offset) and last (positive offset) \\\n"
-"track.\n"
+"Libcdio-paranoia (cd-paranoia) can't handle offsets larger than 580 for \n"
+"first (negative offset) and last (positive offset) track.\n"
 "This option fills the rest with empty samples.\n"
-"\\\n"
 "If disabled, the file will not have the correct size.\n"
-"\\\n"
 "It is recommended to enable this option."
 msgstr ""
 
@@ -1198,7 +1202,6 @@ msgid "Secure Ripping"
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkPreferences.rb:363
-#: ../lib/rubyripper/tui/tuiPreferences.rb:60
 msgid "Rip hidden audio sectors"
 msgstr ""
 
@@ -1401,7 +1404,6 @@ msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkPreferences.rb:690
 #: ../lib/rubyripper/rippingInfoAtStart.rb:101
-#: ../lib/rubyripper/tui/tUIDisc.rb:74 ../lib/rubyripper/tui/tuiDisc.rb:74
 msgid "Track"
 msgstr ""
 
@@ -1434,12 +1436,10 @@ msgid "Programs of choice"
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkPreferences.rb:812
-#: ../lib/rubyripper/tui/tuiPreferences.rb:111
 msgid "Verbose mode"
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkPreferences.rb:813
-#: ../lib/rubyripper/tui/tuiPreferences.rb:112
 msgid "Debug mode"
 msgstr ""
 
@@ -1469,7 +1469,6 @@ msgid "...Scanning drive %s for an audio disc."
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkShortMessage.rb:37
-#: ../lib/rubyripper/tui/tuiMessages.rb:71
 msgid "Welcome to RubyRipperRemix %s."
 msgstr ""
 
@@ -1482,17 +1481,14 @@ msgid ""
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkShortMessage.rb:50
-#: ../lib/rubyripper/tui/tuiMessages.rb:80
 msgid "Opening tray of drive %s."
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkShortMessage.rb:54
-#: ../lib/rubyripper/tui/tuiMessages.rb:82
 msgid "Closing tray of the drive."
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkShortMessage.rb:58
-#: ../lib/rubyripper/tui/tuiMessages.rb:84
 msgid ""
 "Insert an audio-disc and press 'Close tray'.\n"
 "The drive will automatically be scanned for a disc.\n"
@@ -1501,7 +1497,6 @@ msgid ""
 msgstr ""
 
 #: ../lib/rubyripper/gtk3/gtkShortMessage.rb:62
-#: ../lib/rubyripper/tui/tuiMessages.rb:86
 msgid "The eject utility is not found on your system!"
 msgstr ""
 
@@ -1766,7 +1761,6 @@ msgid "Start"
 msgstr ""
 
 #: ../lib/rubyripper/rippingInfoAtStart.rb:102
-#: ../lib/rubyripper/tui/tUIDisc.rb:76 ../lib/rubyripper/tui/tuiDisc.rb:76
 msgid "Length"
 msgstr ""
 
@@ -1832,10 +1826,9 @@ msgstr ""
 msgid "You won't be able to use translations."
 msgstr ""
 
-#: ../lib/rubyripper/system/dependency.rb:112 ../lib/rubyripper/system/dependency.rb:114
-msgid ""
-"You won't have accurate Gnudb string \\\n"
-"calculation unless %s is installed."
+#: ../lib/rubyripper/system/dependency.rb:112
+#: ../lib/rubyripper/system/dependency.rb:114
+msgid "You won't have accurate Gnudb string calculation unless %s is installed."
 msgstr ""
 
 #: ../lib/rubyripper/system/dependency.rb:116
@@ -1899,395 +1892,4 @@ msgid ""
 "\n"
 "CHECKING OPTIONAL DEPENDENCIES\n"
 "\n"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:66 ../lib/rubyripper/tui/tuiDisc.rb:66
-msgid "Disc Info"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:74 ../lib/rubyripper/tui/tuiDisc.rb:74
-msgid "Rip"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:74 ../lib/rubyripper/tui/tuiDisc.rb:74
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:29
-msgid "Title"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:118 ../lib/rubyripper/tui/tuiDisc.rb:118
-msgid "Edit Metadata"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:119 ../lib/rubyripper/tui/tuiDisc.rb:119
-msgid "Select Tracks"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:132 ../lib/rubyripper/tui/tuiDisc.rb:132
-msgid "Edit Disc Info"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:145 ../lib/rubyripper/tui/tuiDisc.rb:145
-msgid "Select field to edit:"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:175 ../lib/rubyripper/tui/tuiDisc.rb:175
-msgid "Edit Track Info"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:186 ../lib/rubyripper/tui/tuiDisc.rb:186
-msgid "Select track to edit:"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:205 ../lib/rubyripper/tui/tuiDisc.rb:205
-msgid "Select Tracks to Rip"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tUIDisc.rb:214 ../lib/rubyripper/tui/tuiDisc.rb:214
-msgid "Use Space to toggle, Enter to confirm:"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiApp.rb:217
-msgid "Goodbye!"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMessages.rb:16
-#: ../lib/rubyripper/tui/tuiMessages.rb:82
-msgid "Scanning drive %s for an audio disc..."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMessages.rb:71
-msgid "Press [F2] to start scanning the drive."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMessages.rb:77
-msgid "No disc found in %s!"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMessages.rb:78
-msgid ""
-"Please insert a disc and push 'Scan drive'.\n"
-"\n"
-"The cdrom drive can be set in 'Preferences'."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMessages.rb:92
-msgid "An unknown error occurred."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMessages.rb:113
-msgid "Open/Close Tray"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:26
-msgid "Multiple MusicBrainz releases found. Which one would you prefer?"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:29
-msgid "Date"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:29
-msgid "Country"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:29
-msgid "Barcode"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:34
-msgid "Unknown country"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:51
-msgid "Multiple Gnudb hits found. Which one would you prefer?"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiMultipleHits.rb:65
-msgid "Select release:"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:43
-msgid "CD-ROM Device"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:44
-msgid "CD-ROM Offset"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:45
-msgid "Pad missing samples with zeroes"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:46
-msgid "Match all chunks count"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:47
-msgid "Match erroneous chunks count"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:48
-msgid "Max trials (0=unlimited)"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:49
-msgid "AccurateRip validation"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:50
-msgid "CTDB verification (image only)"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:51
-msgid "Verify every trial"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:52
-msgid "Extra cd-paranoia parameters"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:53
-msgid "Eject on completion"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:54
-msgid "Only keep log when errors"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:58
-msgid "Create a cuesheet"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:59
-msgid "Rip to single file (Image)"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:61
-msgid "Min seconds to be hidden track"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:63
-msgid "Pre-emphasis handling"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:67
-msgid "FLAC"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:68
-msgid "FLAC options"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:69
-msgid "Vorbis"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:70
-msgid "Oggenc options"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:71
-msgid "LAME MP3"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:72
-msgid "LAME options"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:73
-msgid "Nero AAC"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:74
-msgid "Nero options"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:75
-msgid "Fraunhofer AAC"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:76
-msgid "Fraunhofer options"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:77
-msgid "WavPack"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:78
-msgid "WavPack options"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:79
-msgid "Opus"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:80
-msgid "Opus options"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:81
-msgid "WAVE"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:82
-msgid "Other codec"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:84
-msgid "Playlist support"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:85
-msgid "Max extra encoding threads"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:92
-msgid "Gnudb use first hit"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:96
-msgid "MusicBrainz preferred countries"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:97
-msgid "MusicBrainz preferred date"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:98
-msgid "MusicBrainz use earliest date"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:103
-msgid "Normal files scheme"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:104
-msgid "Various files scheme"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:105
-msgid "Image files scheme"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:106
-msgid "Replace spaces with underscores"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:107
-msgid "Downsize all capital letters"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:110
-msgid "User Interface Type"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:158
-msgid " Preferences "
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:168
-msgid "Change Tab"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:169
-msgid "Select Item"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:170
-msgid "Edit/Toggle"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:171
-msgid "Save Settings"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:172
-msgid "Back to Disc Info"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:222
-msgid ""
-"Validation Error: 'Match all chunks' count must be less than or equal to 'Matc"
-"h erroneous chunks' count!"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiPreferences.rb:227
-msgid "Preferences saved successfully."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:63
-msgid "Ripping Status"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:65
-msgid "Ripping progress"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:66
-msgid "Encoding progress"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:68
-msgid "Log Output"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:145
-msgid "Ripping cancelled by user."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:153
-msgid "The directory %s already exists."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:158
-msgid "Delete existing directory (Overwrite)"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:159
-msgid "Auto rename directory (Rename)"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiRipStatus.rb:162
-msgid "What do you want RubyRipperRemix to do?"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:25
-msgid "Open Log File"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:26
-msgid "Open Destination Directory"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:27
-msgid "Return to Main Menu"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:30
-msgid "Choose an action:"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:38
-msgid "Log file not found!"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:47
-msgid "Directory not found!"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:62
-msgid "The rip has successfully finished."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:64
-msgid "The rip had some problems. Please check the summary/log."
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:67
-msgid "Short Summary"
-msgstr ""
-
-#: ../lib/rubyripper/tui/tuiSummary.rb:82
-msgid "Select Action"
 msgstr ""
