@@ -86,7 +86,7 @@ private
   end
 
   def showDiscInfo
-    @out.puts "DISC INFO"
+    @out.puts _("DISC INFO")
     discInfo().each_value{|value| @out.puts value}
     @out.puts ""
   end
@@ -104,7 +104,7 @@ private
   end
 
   def showTrackInfo
-    @out.puts "TRACK INFO"
+    @out.puts _("TRACK INFO")
     trackInfo().each{|key, value| @out.puts "#{key}. #{value}"}
     @out.puts ""
   end
@@ -136,7 +136,7 @@ private
     @out.puts ' 2) ' + _('Edit the track info')
     @out.puts '99) ' + _("Return to main menu")
     @out.puts ""
-    @int.get("Please type the number of your choice", 99)
+    @int.get(_("Please type the number of your choice"), 99)
   end
 
   def loopMainMenu()
@@ -157,7 +157,7 @@ private
     discInfo().each{|key, value| @out.puts "%2d) #{value}" % key}
     @out.puts "99) " + _("Back to metadata menu")
     @out.puts ""
-    @int.get("Please type the number of the data you wish to change", 99)
+    @int.get(_("Please type the number of the data you wish to change"), 99)
   end
 
   def loopSubMenuDisc
@@ -186,7 +186,7 @@ private
     trackInfo().each{|key, value| @out.puts "%2d) #{value}" % key}
     @out.puts "99) " + _("Back to metadata menu")
     @out.puts ""
-    @int.get("Please type the number of the data you wish to change", 99)
+    @int.get(_("Please type the number of the data you wish to change"), 99)
   end
 
   def loopSubMenuTracks()

@@ -54,8 +54,8 @@ private
     @prefs.cdrom = '/dev/cdrom' if @prefs.testdisc
 
     if theFileFromUserDoesNotExist()
-      @out.puts "WARNING: the provided configfile is not found."
-      @out.puts "The default preferences are used instead."
+      @out.puts _("WARNING: the provided configfile is not found.")
+      @out.puts _("The default preferences are used instead.")
     end
 
     loopMainMenu() if @options['configure']
@@ -108,7 +108,7 @@ private
     @out.puts ' 5) ' + _('Other')
     @out.puts '99) ' + _("Don't change any setting")
     @out.puts ""
-    @int.get("Please type the number of the setting you wish to change", 99)
+    @int.get(_("Please type the number of the setting you wish to change"), 99)
   end
 
   # loop through the main menu
@@ -152,7 +152,7 @@ private
     @out.puts '12) ' + _("Only keep log when errors %s") % [showBool(@prefs.noLog)]
     @out.puts '99) ' + _("Back to settings main menu")
     @out.puts ""
-    @int.get("Please type the number of the setting you wish to change", 99)
+    @int.get(_("Please type the number of the setting you wish to change"), 99)
   end
 
   # loop through the ripping submenu
@@ -191,7 +191,7 @@ private
     @out.puts ' 6) ' + _("Way to handle pre-emphasis") + ": %s" % [@prefs.preEmphasis]
     @out.puts '99) ' + _("Back to settings main menu")
     @out.puts ""
-    @int.get("Please type the number of the setting you wish to change", 99)
+    @int.get(_("Please type the number of the setting you wish to change"), 99)
   end
 
   # loop through the toc submenu
@@ -250,7 +250,7 @@ private
     @out.puts '21) ' + _("Normalize modus") + ": %s" % [@prefs.gain]
     @out.puts '99) ' + _("Back to settings main menu")
     @out.puts ""
-    @int.get("Please type the number of the setting you wish to change", 99)
+    @int.get(_("Please type the number of the setting you wish to change"), 99)
   end
 
   # loop through the codec submenu
@@ -326,7 +326,7 @@ private
     @out.puts ' 8) ' + _("Musicbrainz use first known year (including LPs) %s") % [showBool(@prefs.useEarliestDate)]
     @out.puts '99) ' + _("Back to settings main menu")
     @out.puts ""
-    @int.get("Please type the number of the setting you wish to change", 99)
+    @int.get(_("Please type the number of the setting you wish to change"), 99)
   end
 
   # loop through the freedb menu
@@ -381,7 +381,7 @@ private
     @out.puts '10) ' + _("Debug mode %s") % [showBool(@prefs.debug)]
     @out.puts '99) ' + _("Back to settings main menu")
     @out.puts ""
-    @int.get("Please type the number of the setting you wish to change", 99)
+    @int.get(_("Please type the number of the setting you wish to change"), 99)
   end
 
   # loop through the other menu
